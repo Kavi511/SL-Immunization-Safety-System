@@ -1,5 +1,9 @@
 /.phpunit.cache
 /node_modules
+/frontend/node_modules
+/backend/vendor
+/backend/.env
+/frontend/.env
 /public/build
 /public/hot
 /public/storage
